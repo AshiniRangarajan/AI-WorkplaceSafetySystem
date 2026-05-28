@@ -1,8 +1,3 @@
-"""
-PPE Compliance Monitoring System - Ultra Fast Version
-Optimized for speed with cancellation support and enhanced UI
-"""
-
 import streamlit as st
 import numpy as np
 from PIL import Image
@@ -26,9 +21,9 @@ except ImportError:
     ATTENDANCE_AVAILABLE = False
     st.warning("⚠️ Attendance management not available. Please check installation.")
 
-PROGRESS_UPDATE_INTERVAL = 0.5  # seconds
-RESULTS_HISTORY_LIMIT = 10  # maximum number of results to keep in history
-MODEL_FILE_PATH = os.environ.get("PPE_MODEL_PATH", "best.pt")  # default model file path
+PROGRESS_UPDATE_INTERVAL = 0.5  
+RESULTS_HISTORY_LIMIT = 10  
+MODEL_FILE_PATH = os.environ.get("PPE_MODEL_PATH", "best.pt")  
 
 try:
     from webcam_component import create_webcam_interface
